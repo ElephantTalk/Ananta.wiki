@@ -1,1 +1,1 @@
-Ananta is a web application that allows users to design their own Girih tile patterns as well as other geometric designs. Users can stack different designs together to make an endless number of patterns.
+Ananta is a web application that allows users to design their own geometric designs. Users can stack different designs together to make an endless number of patterns.
