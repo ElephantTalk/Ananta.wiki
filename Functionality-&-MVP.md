@@ -1,4 +1,4 @@
 - [ ] Plane is tiled with regular shapes
 - [ ] User can choose basic polygons to begin with
-- [ ] User can create patterns based on set girih patterns
+- [ ] User can create patterns based on set patterns
 - [ ] User can stack said patterns
